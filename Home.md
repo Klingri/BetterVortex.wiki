@@ -1,1 +1,1 @@
-Welcome to the Vortex.Plus wiki!
+Welcome to the VortexPro wiki!
