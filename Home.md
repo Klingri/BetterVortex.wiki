@@ -1,1 +1,1 @@
-Welcome to the VortexPro wiki!
+Welcome to the BetterVortex wiki!
